@@ -111,6 +111,22 @@ Client-specific setup and downloadable prompts:
 - [Hermes Agent](https://www.hypertxt.ai/guides/hermes-agent/)
 - [OpenCode](https://www.hypertxt.ai/guides/opencode/)
 
+### OpenClaw skill
+
+Install the companion portable Hypertxt skill from its public repository:
+
+```bash
+openclaw skills install \
+  git:simplebytes-com/hypertxt-openclaw@main \
+  --as hypertxt
+```
+
+Configure the MCP server separately so the skill has tools to call. Start with
+the read-only tool filter in the
+[OpenClaw guide](https://www.hypertxt.ai/guides/openclaw/), then enable
+generation, state changes, GSC refreshes, and publishing when you want the
+agent to perform those actions.
+
 ## Python
 
 ```python
@@ -140,4 +156,3 @@ python -m build
 - Prefer environment or secret configuration over command arguments.
 - Inspect the full article before changing state or publishing.
 - Make generation and live publishing explicit.
-

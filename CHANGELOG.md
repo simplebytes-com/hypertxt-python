@@ -6,4 +6,4 @@
 - Added the `hypertxt` CLI for articles, integrations, credits, and GSC.
 - Added the `hypertxt-mcp` stdio and private Streamable HTTP server.
 - Added typed package metadata, tests, CI, and trusted PyPI publishing workflow.
-
+- Added a validated, installable Hypertxt content-operations skill for OpenClaw.
