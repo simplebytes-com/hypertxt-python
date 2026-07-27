@@ -7,3 +7,5 @@
 - Added the `hypertxt-mcp` stdio and private Streamable HTTP server.
 - Added typed package metadata, tests, CI, and trusted PyPI publishing workflow.
 - Added a validated, installable Hypertxt content-operations skill for OpenClaw.
+- Documented the tagged public GitHub install while PyPI publishing awaits
+  registry account authorization.
