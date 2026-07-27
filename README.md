@@ -12,27 +12,23 @@ Use it to:
 
 ## Install
 
-Install the tagged public release into an isolated environment:
+Install the CLI and MCP server into an isolated environment:
 
 ```bash
-pipx install "git+https://github.com/simplebytes-com/hypertxt-python.git@v0.1.0"
+pipx install hypertxt
 ```
 
 Or run the MCP server without a permanent install:
 
 ```bash
-uvx --from "git+https://github.com/simplebytes-com/hypertxt-python.git@v0.1.0" hypertxt-mcp
+uvx --from hypertxt hypertxt-mcp
 ```
 
 Python applications can install it with:
 
 ```bash
-python -m pip install "git+https://github.com/simplebytes-com/hypertxt-python.git@v0.1.0"
+python -m pip install hypertxt
 ```
-
-The shorter `pipx install hypertxt`, `uvx --from hypertxt hypertxt-mcp`, and
-`python -m pip install hypertxt` commands will work after the package's PyPI
-trusted publisher is connected.
 
 ## Authenticate
 
