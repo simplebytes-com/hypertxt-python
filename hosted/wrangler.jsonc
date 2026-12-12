@@ -1,0 +1,19 @@
+{
+  "name": "hypertxt-mcp",
+  "main": "index.js",
+  "compatibility_date": "2026-08-06",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "mcp.hypertxt.ai", "custom_domain": true }],
+  "kv_namespaces": [
+    { "binding": "OAUTH_KV", "id": "2d94d32891f74543bf5716a88af751b5" },
+  ],
+  "ratelimits": [
+    {
+      "name": "AUTH_LIMIT",
+      "namespace_id": "241212",
+      "simple": { "limit": 60, "period": 60 },
+    },
+  ],
+}

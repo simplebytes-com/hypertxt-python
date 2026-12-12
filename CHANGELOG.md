@@ -1,5 +1,9 @@
 # Changelog
 
+## Hosted MCP beta — 2026-12-12
+
+- Add an isolated read-only OAuth Worker, short-lived tokens, PKCE, consent and two-account integration tests.
+
 ## 0.1.1 — 2026-12-12
 
 - Add MCP Registry metadata, a stdio entry point for uvx hypertxt mcp, and the Glama listing link.
