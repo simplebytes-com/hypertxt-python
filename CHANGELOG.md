@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12 — Glama ownership
+
+- Declare the verified GitHub maintainer for the Hypertxt MCP directory listing.
+
 ## Hosted MCP beta — 2026-12-12
 
 - Add an isolated read-only OAuth Worker, short-lived tokens, PKCE, consent and two-account integration tests.
