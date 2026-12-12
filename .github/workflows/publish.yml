@@ -36,3 +36,18 @@ jobs:
           path: dist/
       - uses: pypa/gh-action-pypi-publish@release/v1
 
+
+  registry:
+    needs: publish
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -eu
+          test "v$(jq -r .version server.json)" = "$GITHUB_REF_NAME"
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.26/mcp-publisher_linux_amd64.tar.gz -o publisher.tgz
+          echo "0236fbded8db89b856ac1497158895350e29343e57d6106647ee30cd570af2e6  publisher.tgz" | sha256sum --check
+          tar xzf publisher.tgz mcp-publisher
+          curl --retry 6 --retry-all-errors -fsS "https://pypi.org/pypi/hypertxt/${GITHUB_REF_NAME#v}/json" | jq -e '.info.description | contains("mcp-name: io.github.simplebytes-com/hypertxt")'
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

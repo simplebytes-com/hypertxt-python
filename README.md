@@ -1,5 +1,9 @@
 # Hypertxt Python
 
+<!-- mcp-name: io.github.simplebytes-com/hypertxt -->
+
+[Glama MCP directory](https://glama.ai/mcp/servers/simplebytes-com/hypertxt-python)
+
 The official Python client, command-line interface, and MCP server for
 [Hypertxt](https://www.hypertxt.ai).
 

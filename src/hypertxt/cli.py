@@ -19,6 +19,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--json", action="store_true", help="Print machine-readable JSON")
     commands = parser.add_subparsers(dest="command", required=True)
 
+    commands.add_parser("mcp", help="Hypertxt MCP server (stdio)")
     commands.add_parser("status", help="Show plan and remaining credits")
     commands.add_parser("projects", help="List projects")
 
@@ -94,6 +95,11 @@ def build_parser() -> argparse.ArgumentParser:
 
 def run(argv: Sequence[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
+    if args.command == "mcp":
+        from .mcp_server import run as serve
+
+        serve(["--transport", "stdio"])
+        return 0
     try:
         with HypertxtClient(api_key=args.api_key, base_url=args.api_url) as client:
             result = _execute(client, args)

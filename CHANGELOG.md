@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — 2026-12-12
+
+- Add MCP Registry metadata, a stdio entry point for uvx hypertxt mcp, and the Glama listing link.
+
 ## 0.1.0 — 2026-07-27
 
 - Published the official account-scoped Hypertxt Python client.

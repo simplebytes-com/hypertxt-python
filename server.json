@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.simplebytes-com/hypertxt",
+  "title": "Hypertxt",
+  "description": "Hypertxt MCP: Search Console data, SEO article drafts, editorial review and CMS publishing.",
+  "repository": {
+    "url": "https://github.com/simplebytes-com/hypertxt-python",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.hypertxt.ai/guides/mcp/",
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "hypertxt",
+      "version": "0.1.1",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "HYPERTXT_API_KEY",
+          "description": "Hypertxt API key",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ],
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
